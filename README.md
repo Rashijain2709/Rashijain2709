@@ -1,4 +1,4 @@
-# Hi, I am Rashi Jain
+# Hi, I'm Rashi Jain
 
 I am a Full Stack Developer (MERN) with **1.7+ years of experience** building scalable web applications.
 
