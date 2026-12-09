@@ -1,4 +1,4 @@
-# Hi, I'm Rashi Jain
+# Hi, I am Rashi Jain
 
 I am a **Software Developer (MERN Stack)** with **2.5+ years of experience** building responsive, scalable, and user-friendly web applications.
 
