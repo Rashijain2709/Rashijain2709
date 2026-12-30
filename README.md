@@ -21,7 +21,7 @@ I am a **Software Developer (MERN Stack)** with **2.5+ years of experience** bui
 ### Connect With Me
 
 - **Email:** [rjrashijain2709@gmail.com](mailto:rjrashijain2709@gmail.com)
-- **Portfolio:** [Visit My Portfolio](https://rashi-jain-dev-4skbp2y.gamma.site/rashi-jain-frontend-developer)
+- **Portfolio:** [Visit My Portfolio](https://rashi-jain-portfolio.vercel.app/)
 - **LinkedIn:** [Connect on LinkedIn](https://www.linkedin.com/in/rjrashi2709/)
 
 ---
