@@ -1,6 +1,6 @@
 # Hi, I am Rashi Jain
 
-I am a **Software Developer (MERN Stack)** with **2.5+ years of experience** building responsive, scalable, and user-friendly web applications.
+I am a **Frontend Developer** with **2.5+ years of experience** building responsive, scalable, and user-friendly web applications.
 
 ### About Me
 
@@ -15,7 +15,7 @@ I am a **Software Developer (MERN Stack)** with **2.5+ years of experience** bui
 - **Frontend:** React.js, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS
 - **Backend:** Node.js, Express.js, REST APIs
 - **Database:** MongoDB, SQL
-- **State Management:** Redux, Zustand, TanStack Query
+- **State Management:** Redux, TanStack Query
 - **Tools:** Git, GitHub, VS Code, Postman
 
 ### Connect With Me
